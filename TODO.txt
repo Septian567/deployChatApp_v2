@@ -1,0 +1,12 @@
+TODO
+1. buat agar saat ganti avatar, avatar lama terhapus -- SUCCESS
+2. buat saat delete pesen, file di bucket juga dihapus -- SUCCESS
+3. buat lifecycle agar setiap file di bucket dihapus dalam 1 hari -- SUCCESS
+4. perbaiki edit kontak agar tidak bisa mengedit email (cukup alias dan foto profil) -- SUCCESS
+
+
+4. perbaiki edit kontak agar tidak bisa mengedit email (cukup alias dan foto profil)
+- contactController
+- contactService
+
+https://documenter.getpostman.com/view/19977783/2sB3HooK1S
